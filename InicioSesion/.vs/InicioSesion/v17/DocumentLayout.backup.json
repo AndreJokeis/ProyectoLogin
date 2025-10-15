@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|c:\\users\\garci\\documents\\itsur\\5 semestre\\taller de bd\\iniciosesion_project\\iniciosesion\\presentation\\frmregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\data\\sql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:data\\sql.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\presentation\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\presentation\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|c:\\users\\garci\\documents\\itsur\\5 semestre\\taller de bd\\iniciosesion_project\\iniciosesion\\presentation\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\presentation\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\presentation\\frmregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{767B4DE8-AC28-4581-85F3-5C1116CF4335}|InicioSesion.csproj|solutionrelative:presentation\\frmregistro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentation\\frmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T05:10:36.337Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmMenu.cs",
+              "RelativeToolTip": "Presentation\\frmMenu.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowEkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:38:25.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmRegistro.cs",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmRegistro.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmRegistro.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmRegistro.cs",
+              "RelativeToolTip": "Presentation\\frmRegistro.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:50:10.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmLogin.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmLogin.cs",
+              "RelativeToolTip": "Presentation\\frmLogin.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAADwvyUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:44:58.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQL.cs",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Data\\SQL.cs",
+              "RelativeDocumentMoniker": "Data\\SQL.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Data\\SQL.cs",
+              "RelativeToolTip": "Data\\SQL.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T05:18:16.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentation\\frmMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:23:45.085Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmRegistro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmRegistro.cs",
+              "RelativeDocumentMoniker": "Presentation\\frmRegistro.cs",
+              "ToolTip": "C:\\Users\\garci\\Documents\\ITSUR\\5 Semestre\\Taller de BD\\InicioSesion_Project\\InicioSesion\\Presentation\\frmRegistro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentation\\frmRegistro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:36:13.098Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
